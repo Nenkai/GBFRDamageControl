@@ -1,0 +1,58 @@
+{
+  "ModId": "gbfr.damage.control",
+  "ModName": "Damage Control (No Variance/Randomization)",
+  "ModAuthor": "Nenkai",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Damage Control - Disables damage variance/randomization (~95% <-> ~105% --> 100% always).\nThis mod can be configured by right-clicking and pressing 'Configure'.",
+  "ModDll": "GBFRDamageControl.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "x86/GBFRDamageControl.dll",
+  "ModR2RManagedDll64": "x64/GBFRDamageControl.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "GBFRDamageControl.ReleaseMetadata.json",
+  "PluginData": {
+    "GitHubDependencies": {
+      "IdToConfigMap": {
+        "gbfr.damage.control": {
+          "Config": {
+            "UserName": "Nenkai",
+            "RepositoryName": "GBFRDamageControl",
+            "UseReleaseTag": true,
+            "AssetFileName": "Mod.zip"
+          },
+          "ReleaseMetadataName": "GBFRDamageControl.ReleaseMetadata.json"
+        },
+        "reloaded.sharedlib.hooks": {
+          "Config": {
+            "UserName": "Sewer56",
+            "RepositoryName": "Reloaded.SharedLib.Hooks.ReloadedII",
+            "UseReleaseTag": true,
+            "AssetFileName": "reloaded.sharedlib.hooks.zip"
+          },
+          "ReleaseMetadataName": "Sewer56.Update.ReleaseMetadata.json"
+        }
+      }
+    },
+    "GitHubRelease": {
+      "UserName": "Nenkai",
+      "RepositoryName": "GBFRDamageControl",
+      "UseReleaseTag": true,
+      "AssetFileName": "Mod.zip"
+    }
+  },
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "Reloaded.Memory.SigScan.ReloadedII",
+    "reloaded.sharedlib.hooks"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "granblue_fantasy_relink.exe"
+  ],
+  "ProjectUrl": ""
+}
