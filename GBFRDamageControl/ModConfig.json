@@ -2,7 +2,7 @@
   "ModId": "gbfr.damage.control",
   "ModName": "Damage Control (No Variance/Randomization)",
   "ModAuthor": "Nenkai",
-  "ModVersion": "1.0.0",
+  "ModVersion": "1.0.1",
   "ModDescription": "Damage Control - Disables damage variance/randomization (~95% <-> ~105% --> 100% always).\nThis mod can be configured by right-clicking and pressing 'Configure'.",
   "ModDll": "GBFRDamageControl.dll",
   "ModIcon": "Preview.png",
